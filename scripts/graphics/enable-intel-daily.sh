@@ -20,6 +20,9 @@ fi
 install -Dm644 "${root}/scripts/graphics/nvidia-off-modprobe.conf" /etc/modprobe.d/retinaforge-nvidia-off.conf
 install -Dm644 "${root}/scripts/graphics/apple-gmux-intel.conf" /etc/modprobe.d/retinaforge-apple-gmux-intel.conf
 install -Dm644 "${root}/scripts/graphics/apple-gmux-softdep.conf" /etc/modprobe.d/retinaforge-apple-gmux-softdep.conf
+# Handoff experiment wedges boot — keep off on the default Intel daily path.
+systemctl disable retinaforge-gmux-edp-handoff.service 2>/dev/null || true
+rm -f /etc/systemd/system/retinaforge-gmux-edp-handoff.service
 install -Dm644 "${root}/scripts/graphics/retinaforge-gmux-nouveau.service" /etc/systemd/system/retinaforge-gmux-nouveau.service
 systemctl daemon-reload
 systemctl enable retinaforge-gmux-nouveau.service
