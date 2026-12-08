@@ -31,9 +31,6 @@ Results must not be generalized to every 2013 MacBook Pro, every
 Private captures, recovery media, deal photos, raw traces, and build outputs
 stay out of Git under the local RetinaForge `local-only/` hub.
 
-Fleet SSH aliases for the lab laptop vs. the controller Mac are documented in
-[`docs/fleet-naming.md`](docs/fleet-naming.md).
-
 ## Native Big Sur Workstation
 
 Keep Big Sur as the stable host. Use MacPorts for maintained packages, compile
@@ -81,8 +78,7 @@ home volume stayed ~8 ms. Big Sur remains on a shrunk APFS slice. The
 2026-07-30 appliance/USB work below remains the AHCI capture harness;
 do not treat the Omarchy install as that trace.
 See [`docs/linux-native-roadmap.md`](docs/linux-native-roadmap.md) for the
-storage and graphics gates. For continuation on another host, start with the
-[session handoff](docs/session-handoff.md).
+storage and graphics gates.
 
 ### Storage goal
 

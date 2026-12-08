@@ -66,8 +66,7 @@ See initial procedure in git history. Summary:
 ### Agent policy (docs)
 
 Intel i915 desktop is the **primary goal**. Discrete/LTS NVIDIA is **emergency
-SSH recovery only** — documented in `docs/session-handoff.md` and
-`docs/fleet-naming.md`.
+SSH recovery only**.
 
 ## Part 3 — Afternoon: `apple_gmux.force_igd=1` breakthrough
 
